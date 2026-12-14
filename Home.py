@@ -46,7 +46,7 @@ with col1:
     # Add preferred default basemap LAST (visible on startup)
     folium.TileLayer(tiles="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", attr="Esri", name="Satellite View").add_to(m)
     folium.TileLayer(tiles="https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png", attr="OpenTopoMap", name="Topographic View").add_to(m)
-    folium.TileLayer("Cartodb Positron", name="Street View").add_to(m)
+    # folium.TileLayer("Cartodb Positron", name="Street View").add_to(m)
 
     # Add GeoJSON layers here
     boundary = gpd.read_file(r'GeoJSON/boundary.geojson', engine="fiona").to_wkt()
