@@ -47,6 +47,8 @@ with col1:
     folium.TileLayer(tiles="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", attr="Esri", name="Satellite View").add_to(m)
     folium.TileLayer(tiles="https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png", attr="OpenTopoMap", name="Topographic View").add_to(m)
     # folium.TileLayer("Cartodb Positron", name="Street View").add_to(m)
+    folium.TileLayer('https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png?key=cb1_5p5b_1_befd23d028553e50ec09e2f7', attr="Cartodb Positron", name="Street View").add_to(m)
+    
 
     # Add GeoJSON layers here
     boundary = gpd.read_file(r'GeoJSON/boundary.geojson', engine="fiona").to_wkt()
